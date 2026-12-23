@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>האתר הראשון שלי בשרת</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge" id="where"></span>
+      <h1>האתר הראשון שלי בשרת 🌐</h1>
+      <p class="sub">דף ניסיון כדי להבין איך עובדים עם Vercel</p>
+    </header>
+
+    <section class="card">
+      <h2>שלב 1: אתר סטטי</h2>
+      <p>
+        הדף הזה בנוי משלושה קבצים: <code>index.html</code> (התוכן),
+        <code>style.css</code> (העיצוב) ו-<code>script.js</code> (ההתנהגות).
+        השרת שולח אותם כמו שהם לדפדפן, והדפדפן מציג אותם.
+      </p>
+      <p>הכפתור הזה רץ <strong>בדפדפן שלך</strong>, בלי לפנות לשרת:</p>
+      <button id="clientBtn">לחצי כאן</button>
+      <div class="result" id="clientResult"></div>
+    </section>
+
+    <section class="card">
+      <h2>שלב 2: פונקציית שרת</h2>
+      <p>
+        הכפתור הזה שולח בקשה <strong>לשרת של Vercel</strong>. השרת מריץ את הקובץ
+        <code>api/hello.js</code> ומחזיר תשובה.
+      </p>
+      <p class="note">
+        כשפותחים את הקובץ מהמחשב הכפתור הזה לא יעבוד, כי אין שרת.
+        אחרי ההעלאה ל-Vercel הוא יתחיל לעבוד, וזה בדיוק ההבדל בין צד לקוח לצד שרת.
+      </p>
+      <button id="serverBtn">שאלי את השרת</button>
+      <div class="result" id="serverResult"></div>
+    </section>
+
+    <footer>נבנה כניסוי ראשון בעבודה עם שרת</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
